@@ -1,3 +1,5 @@
+package TAREA8;
+
 /*
 Haz un programa que cree cuatro hilos y los ejecute de manera simultánea, pero que no
 espere por la finalización de los mismos. Cada hilo representará a un profesor cuyo "nivel de cabreo"

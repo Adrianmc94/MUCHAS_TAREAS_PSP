@@ -1,4 +1,4 @@
-/*
+package TAREA3;/*
 Crea un programa en Java que permita al usuario, desde la línea de comandos, abrir un archivo existente o crear uno nuevo utilizando un editor de texto sencillo disponible en el sistema (por ejemplo: gnome-text-editor, gedit, notepad, etc.).
 El usuario deberá introducir por teclado el nombre del archivo o su ruta completa (incluyendo la extensión).
 Si el archivo no existe, el editor deberá permitir su creación.

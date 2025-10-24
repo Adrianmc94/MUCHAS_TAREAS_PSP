@@ -1,3 +1,5 @@
+package TAREA2;
+
 import java.util.Properties;
 /*
 Revisa la documentación de las clases System y Runtime para hacer un programa que al ejecutarse muestre:

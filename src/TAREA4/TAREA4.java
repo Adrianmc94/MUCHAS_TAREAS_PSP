@@ -1,4 +1,5 @@
-import com.sun.tools.javac.Main;
+package TAREA4;
+
 import java.io.File;
 import java.io.IOException;
 /*
